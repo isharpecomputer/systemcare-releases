@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.126",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.126/SystemCare-1.7.126-x64.msi",
-    "sha256":  "32AA5744C0BB035574599DB2A5E6EAEC02FC5FEE1ED97966A9478469D2A45E7A",
-    "sizeBytes":  78000128,
-    "releasedUtc":  "2026-12-05T19:39:17Z",
-    "notes":  "Technician installs report their checks and any problems to the dashboard instead of to the customer."
+    "version":  "1.7.127",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.127/SystemCare-1.7.127-x64.msi",
+    "sha256":  "CFC85467B6D8DA6A6F6EF7C2C944F18C7C437C18399F923899DE472D0AC92970",
+    "sizeBytes":  77975552,
+    "releasedUtc":  "2026-12-05T19:49:09Z",
+    "notes":  "The dashboard no longer gets stuck on \"Checking...\" when a drive (such as a USB card reader) never answers."
 }
