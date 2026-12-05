@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.127",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.127/SystemCare-1.7.127-x64.msi",
-    "sha256":  "CFC85467B6D8DA6A6F6EF7C2C944F18C7C437C18399F923899DE472D0AC92970",
-    "sizeBytes":  77975552,
-    "releasedUtc":  "2026-12-05T19:49:09Z",
-    "notes":  "The dashboard no longer gets stuck on \"Checking...\" when a drive (such as a USB card reader) never answers."
+    "version":  "1.7.128",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.128/SystemCare-1.7.128-x64.msi",
+    "sha256":  "49360403479DD2C2E40794419E5A1C94C764B33BEA825975AE98C653AF515FF7",
+    "sizeBytes":  78016512,
+    "releasedUtc":  "2026-12-05T20:06:17Z",
+    "notes":  "Technician installs can use a default password from the dashboard, start with the CLOSE BROWSER button off, and the setup page shows technician setup messages next to its button."
 }
