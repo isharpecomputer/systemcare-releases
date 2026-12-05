@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.125",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.125/SystemCare-1.7.125-x64.msi",
-    "sha256":  "8543EC0EF017538F5A53ABCE419FC45F556C9FD0CDEC5B8B794E7913EDDFFA85",
-    "sizeBytes":  78012416,
-    "releasedUtc":  "2026-12-05T18:08:23Z",
-    "notes":  "Technician installs can stay out of sight, with an optional monthly cleanup and weekly security and drive checks."
+    "version":  "1.7.126",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.126/SystemCare-1.7.126-x64.msi",
+    "sha256":  "32AA5744C0BB035574599DB2A5E6EAEC02FC5FEE1ED97966A9478469D2A45E7A",
+    "sizeBytes":  78000128,
+    "releasedUtc":  "2026-12-05T19:39:17Z",
+    "notes":  "Technician installs report their checks and any problems to the dashboard instead of to the customer."
 }
