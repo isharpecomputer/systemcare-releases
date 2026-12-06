@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.124",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.124/SystemCare-1.7.124-x64.msi",
-    "sha256":  "8617A64617131A65CEE2993D7540B967CD6FAD99DB778E094166D5E0D13C945E",
-    "sizeBytes":  77352960,
-    "releasedUtc":  "2026-11-06T12:33:38Z",
-    "notes":  "SystemCare is now signed as iSharpe Computer Solutions, so Windows Smart App Control trusts it."
+    "version":  "1.7.128",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.128/SystemCare-1.7.128-x64.msi",
+    "sha256":  "49360403479DD2C2E40794419E5A1C94C764B33BEA825975AE98C653AF515FF7",
+    "sizeBytes":  78016512,
+    "releasedUtc":  "2026-12-05T20:06:17Z",
+    "notes":  "Technician installs can use a default password from the dashboard, start with the CLOSE BROWSER button off, and the setup page shows technician setup messages next to its button."
 }
