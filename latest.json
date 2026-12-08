@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.128",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.128/SystemCare-1.7.128-x64.msi",
-    "sha256":  "49360403479DD2C2E40794419E5A1C94C764B33BEA825975AE98C653AF515FF7",
-    "sizeBytes":  78016512,
-    "releasedUtc":  "2026-12-05T20:06:17Z",
-    "notes":  "Technician installs can use a default password from the dashboard, start with the CLOSE BROWSER button off, and the setup page shows technician setup messages next to its button."
+    "version":  "1.7.129",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.129/SystemCare-1.7.129-x64.msi",
+    "sha256":  "12C1474B07D04CC4DF536F16A8FE54541545B05B2075D1A8A785535B1696D9E8",
+    "sizeBytes":  77975552,
+    "releasedUtc":  "2026-12-07T00:10:21Z",
+    "notes":  "Technician installs tell the dashboard which messages they show (business: nothing on screen, or home: monthly and weekly notes)."
 }
