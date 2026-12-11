@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.129",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.129/SystemCare-1.7.129-x64.msi",
-    "sha256":  "12C1474B07D04CC4DF536F16A8FE54541545B05B2075D1A8A785535B1696D9E8",
-    "sizeBytes":  77975552,
-    "releasedUtc":  "2026-12-07T00:10:21Z",
-    "notes":  "Technician installs tell the dashboard which messages they show (business: nothing on screen, or home: monthly and weekly notes)."
+    "version":  "1.7.130",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.130/SystemCare-1.7.130-x64.msi",
+    "sha256":  "2CB7B558CB49A5F5783A513EDB46006CFCBA90B6F55699E2A7E9DCB2AD77ABE4",
+    "sizeBytes":  78123008,
+    "releasedUtc":  "2026-12-11T13:48:17Z",
+    "notes":  "System Image: a saved copy of Windows the computer can be put back to, even from the dashboard, with progress shown there. My Files keeps personal folders safe from a restore."
 }
