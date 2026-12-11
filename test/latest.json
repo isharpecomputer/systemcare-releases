@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.130",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.130/SystemCare-1.7.130-x64.msi",
-    "sha256":  "2CB7B558CB49A5F5783A513EDB46006CFCBA90B6F55699E2A7E9DCB2AD77ABE4",
-    "sizeBytes":  78123008,
-    "releasedUtc":  "2026-12-11T13:48:17Z",
-    "notes":  "System Image: a saved copy of Windows the computer can be put back to, even from the dashboard, with progress shown there. My Files keeps personal folders safe from a restore."
+    "version":  "1.7.131",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.131/SystemCare-1.7.131-x64.msi",
+    "sha256":  "A1EFD04166D38231D7EEE3D4D952E3AF6F42498A9E968B4548C815B0DAAFEDF3",
+    "sizeBytes":  78159872,
+    "releasedUtc":  "2026-12-11T20:54:57Z",
+    "notes":  "System Image: saving a copy no longer fails when SystemCare checks in during the save."
 }
