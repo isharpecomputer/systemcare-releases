@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.129",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.129/SystemCare-1.7.129-x64.msi",
-    "sha256":  "12C1474B07D04CC4DF536F16A8FE54541545B05B2075D1A8A785535B1696D9E8",
-    "sizeBytes":  77975552,
-    "releasedUtc":  "2026-12-07T00:10:21Z",
-    "notes":  "Technician installs tell the dashboard which messages they show (business: nothing on screen, or home: monthly and weekly notes)."
+    "version":  "1.7.132",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.132/SystemCare-1.7.132-x64.msi",
+    "sha256":  "55EA7E64DD586ACA469ABD65F995AE718FD0D7F874AA351F1D0F00BC051290AB",
+    "sizeBytes":  78151680,
+    "releasedUtc":  "2026-12-12T01:01:00Z",
+    "notes":  "System Image: the saved copy leaves out OneDrive, Dropbox and other online folders, which could stop it from saving."
 }
