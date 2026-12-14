@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.133",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.133/SystemCare-1.7.133-x64.msi",
-    "sha256":  "3C45B19959F65ADCDC6AF8036C1495720935ADAF388630063721FCB6340C70CF",
-    "sizeBytes":  78118912,
-    "releasedUtc":  "2026-12-13T15:38:39Z",
-    "notes":  "Technician installs ask Business or Personal. The CLOSE BROWSER button starts off on new installs. Technician computers get no browser locks or extra schedules."
+    "version":  "1.7.134",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.134/SystemCare-1.7.134-x64.msi",
+    "sha256":  "CAA36E634DFEE1B9E425C5301E9FC56D04B4EC15CE11B9499479E64A401825FB",
+    "sizeBytes":  78102528,
+    "releasedUtc":  "2026-12-14T13:40:48Z",
+    "notes":  "Technician installs start by warning about remote-control programs such as TeamViewer instead of blocking them. A settings set can still turn blocking on."
 }
