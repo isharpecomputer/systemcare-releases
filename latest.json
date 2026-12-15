@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.132",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.132/SystemCare-1.7.132-x64.msi",
-    "sha256":  "55EA7E64DD586ACA469ABD65F995AE718FD0D7F874AA351F1D0F00BC051290AB",
-    "sizeBytes":  78151680,
-    "releasedUtc":  "2026-12-12T01:01:00Z",
-    "notes":  "System Image: the saved copy leaves out OneDrive, Dropbox and other online folders, which could stop it from saving."
+    "version":  "1.7.133",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.133/SystemCare-1.7.133-x64.msi",
+    "sha256":  "3C45B19959F65ADCDC6AF8036C1495720935ADAF388630063721FCB6340C70CF",
+    "sizeBytes":  78118912,
+    "releasedUtc":  "2026-12-13T15:38:39Z",
+    "notes":  "Technician installs ask Business or Personal. The CLOSE BROWSER button starts off on new installs. Technician computers get no browser locks or extra schedules."
 }
