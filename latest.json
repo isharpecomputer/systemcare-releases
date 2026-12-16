@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.135",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.135/SystemCare-1.7.135-x64.msi",
-    "sha256":  "B2D47B87DAFC96C8FFBB647C912C2844314D688FE7187A6E92FFCB3BFEDF4B85",
-    "sizeBytes":  78172160,
-    "releasedUtc":  "2026-12-14T16:44:09Z",
-    "notes":  "My Files now closes FileSafe while it moves Documents, Desktop and Pictures, and starts it again afterwards, so FileSafe can\u0027t mistake the move for deletions."
+    "version":  "1.7.137",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.137/SystemCare-1.7.137-x64.msi",
+    "sha256":  "3A695D1C81EABB8C04E406FFBB175D31BD6FC9AB20827FCB6906D56328776BA6",
+    "sizeBytes":  78147584,
+    "releasedUtc":  "2026-12-15T01:48:02Z",
+    "notes":  "Your support company can now choose on its dashboard which computers get new versions first."
 }
