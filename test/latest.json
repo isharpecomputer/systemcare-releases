@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.138",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.138/SystemCare-1.7.138-x64.msi",
-    "sha256":  "37126C5DEA7D1C5CF2ABBB9BB0A44C7F6CAF133553A9C90EE0AE15B306ADB433",
-    "sizeBytes":  78761984,
-    "releasedUtc":  "2026-12-17T03:13:36Z",
+    "version":  "1.7.139",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.139/SystemCare-1.7.139-x64.msi",
+    "sha256":  "07BF2AC9205954ADA26382A887828AF7D3FF112DD2852FA3EBC9433B7E3ED51D",
+    "sizeBytes":  78802944,
+    "releasedUtc":  "2026-12-17T03:25:16Z",
     "notes":  "New tools for your support technician, and small improvements."
 }
