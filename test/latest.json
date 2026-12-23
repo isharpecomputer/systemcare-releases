@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.141",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.141/SystemCare-1.7.141-x64.msi",
-    "sha256":  "9195A2352BD198D6ACFE2F04CE84271584E1158B0B13556AD1E0940886675A69",
-    "sizeBytes":  78794752,
-    "releasedUtc":  "2026-12-22T21:19:54Z",
-    "notes":  "The Security Scan page now has a quick scan as its main button. A full scan, with Microsoft Defender, is the small link under it."
+    "version":  "1.7.142",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.142/SystemCare-1.7.142-x64.msi",
+    "sha256":  "004D67DF43CC840FA16A485EA922142695FDD88B519DE867632BED365521C1B8",
+    "sizeBytes":  78802944,
+    "releasedUtc":  "2026-12-23T16:14:17Z",
+    "notes":  "The CLOSE BROWSER button steps aside when EasyDesk shows its own, so there is only one of them on the screen."
 }
