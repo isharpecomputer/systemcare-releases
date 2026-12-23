@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.140",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.140/SystemCare-1.7.140-x64.msi",
-    "sha256":  "91D1DECF7B1A2EA3EC9C688ABF3BB00F54A18A1F1CF4BDFA9627B8A6F5D4ABDC",
-    "sizeBytes":  78774272,
-    "releasedUtc":  "2026-12-17T14:00:21Z",
-    "notes":  "The Backups page now shows backups to a network drive correctly."
+    "version":  "1.7.141",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.141/SystemCare-1.7.141-x64.msi",
+    "sha256":  "9195A2352BD198D6ACFE2F04CE84271584E1158B0B13556AD1E0940886675A69",
+    "sizeBytes":  78794752,
+    "releasedUtc":  "2026-12-22T21:19:54Z",
+    "notes":  "The Security Scan page now has a quick scan as its main button. A full scan, with Microsoft Defender, is the small link under it."
 }
