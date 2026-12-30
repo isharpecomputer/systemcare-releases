@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.145",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.145/SystemCare-1.7.145-x64.msi",
-    "sha256":  "0651A0A94FC6D365D1B73FBA60B9D539340FC0E9110AE4C3680EEA8FD7D11D1F",
-    "sizeBytes":  78802944,
-    "releasedUtc":  "2026-12-30T16:29:06Z",
-    "notes":  "A customer\u0027s name and phone number now stay the same in SystemCare, on the dashboard and in the CRM, and fill in EasyDesk\u0027s Get help."
+    "version":  "1.7.154",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.154/SystemCare-1.7.154-x64.msi",
+    "sha256":  "08362D3DD77F7A2AD87AB3EC46E9B65D891A4E62E5901381B2EA41462F70CD0E",
+    "sizeBytes":  78860288,
+    "releasedUtc":  "2026-12-30T18:34:38Z",
+    "notes":  "New programs can no longer be installed by accident: SystemCare stops the installer and asks first. Programs you already have keep working and updating. Change it on the Settings page."
 }
