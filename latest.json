@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.143",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.143/SystemCare-1.7.143-x64.msi",
-    "sha256":  "B6E08E74315096CF55EFBF7C75BF4446BD902BAE80B29A2BED8D1B4AB56D1EB8",
-    "sizeBytes":  78819328,
-    "releasedUtc":  "2026-12-23T16:42:38Z",
-    "notes":  "Clearer setting for software the computer\u0027s manufacturer preinstalled: scans either check for it and remove it, or do not check at all. It is off unless you turn it on."
+    "version":  "1.7.144",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.144/SystemCare-1.7.144-x64.msi",
+    "sha256":  "FE048AE28D574D1A9868A02DBCAD02ABD191D34738F369935E682811442B9FBD",
+    "sizeBytes":  78839808,
+    "releasedUtc":  "2026-12-29T17:29:42Z",
+    "notes":  "New maintenance schedules are named Maintenance 2, Maintenance 3 and so on, and a schedule can be started with one click from EasyDesk\u0027s utility bar."
 }
