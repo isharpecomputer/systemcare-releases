@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.154",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.154/SystemCare-1.7.154-x64.msi",
-    "sha256":  "08362D3DD77F7A2AD87AB3EC46E9B65D891A4E62E5901381B2EA41462F70CD0E",
-    "sizeBytes":  78860288,
-    "releasedUtc":  "2026-12-30T18:34:38Z",
-    "notes":  "New programs can no longer be installed by accident: SystemCare stops the installer and asks first. Programs you already have keep working and updating. Change it on the Settings page."
+    "version":  "1.7.155",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.155/SystemCare-1.7.155-x64.msi",
+    "sha256":  "A44614BAB08F61EC55B0B87EC6CC8B7926D72BA216BE9FA48C4AC857CFFC5F68",
+    "sizeBytes":  78954496,
+    "releasedUtc":  "2026-12-30T19:43:03Z",
+    "notes":  "Programs you say you want to keep may now start with Windows too. Resetting a browser only puts back what was changed. Boxes you tick stay ticked. EasyDesk can clean your browsers with one button."
 }
