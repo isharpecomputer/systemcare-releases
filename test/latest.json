@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.158",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.158/SystemCare-1.7.158-x64.msi",
-    "sha256":  "7DD295415BB07C11109B5BEAE97B8C7F610B7781EE90FDD755ECADF55D8953D6",
-    "sizeBytes":  78987264,
-    "releasedUtc":  "2027-01-01T16:35:52Z",
-    "notes":  "Your own support company\u0027s remote support and iSharpe programs always start, also with the install lock on, and a support session is no longer closed by mistake. New programs still cannot be installed by accident: SystemCare asks first."
+    "version":  "1.7.159",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.159/SystemCare-1.7.159-x64.msi",
+    "sha256":  "CE47C2A1947C427773729029D292CDFDDB2184B53858EB93D24C1FD9597ADBE9",
+    "sizeBytes":  79060992,
+    "releasedUtc":  "2027-01-01T20:06:37Z",
+    "notes":  "Remote support from your own support company always gets in, also with an older download, and a remote-control session of somebody else is closed. A program you blocked stays blocked while you install another. Without a license SystemCare only warns and changes nothing."
 }
