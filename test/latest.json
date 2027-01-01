@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.156",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.156/SystemCare-1.7.156-x64.msi",
-    "sha256":  "D5B27C31A40C2759E0381C155E01DE70204D1C596AA1699C34B9AF9183E9122C",
-    "sizeBytes":  78970880,
-    "releasedUtc":  "2026-12-31T15:09:04Z",
-    "notes":  "New programs can no longer be installed by accident: SystemCare asks first. Your own support company\u0027s remote support sessions start as usual. Programs you keep may start with Windows. Boxes you tick stay ticked."
+    "version":  "1.7.157",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.157/SystemCare-1.7.157-x64.msi",
+    "sha256":  "D7B5AAC81F18ED493D2939BE91362ABA4FF5C55A15316F3AB5AEE04AD4427270",
+    "sizeBytes":  78954496,
+    "releasedUtc":  "2027-01-01T14:31:05Z",
+    "notes":  "New programs can no longer be installed by accident: SystemCare asks first, and one you say no to stays blocked. Your own support company\u0027s remote support sessions start as usual. Programs you keep may start with Windows. Boxes you tick stay ticked."
 }
