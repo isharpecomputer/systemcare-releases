@@ -2,3 +2,4 @@
 1.7.154  # install lock blocks one-time ScreenConnect support sessions
 1.7.155  # same, and cleanup ticks can be lost
 1.7.156  # replaced by 1.7.157: Windows' own blocked box on top, a refused program could be trusted after another install
+1.7.157  # replaced by 1.7.158: the support company's own click-to-run support session was closed, iSharpe programs could be stopped
