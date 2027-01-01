@@ -3,3 +3,4 @@
 1.7.155  # same, and cleanup ticks can be lost
 1.7.156  # replaced by 1.7.157: Windows' own blocked box on top, a refused program could be trusted after another install
 1.7.157  # replaced by 1.7.158: the support company's own click-to-run support session was closed, iSharpe programs could be stopped
+1.7.158  # replaced by 1.7.159: another company's ScreenConnect could use the opening made for the support company's own, a refused program could run during another install
