@@ -1,3 +1,4 @@
 # Versions that must never go to customers (see .github/scripts/promote.py). Alan, 2026-12-31: replaced by 1.7.156.
 1.7.154  # install lock blocks one-time ScreenConnect support sessions
 1.7.155  # same, and cleanup ticks can be lost
+1.7.156  # replaced by 1.7.157: Windows' own blocked box on top, a refused program could be trusted after another install
