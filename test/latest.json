@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.157",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.157/SystemCare-1.7.157-x64.msi",
-    "sha256":  "D7B5AAC81F18ED493D2939BE91362ABA4FF5C55A15316F3AB5AEE04AD4427270",
-    "sizeBytes":  78954496,
-    "releasedUtc":  "2027-01-01T14:31:05Z",
-    "notes":  "New programs can no longer be installed by accident: SystemCare asks first, and one you say no to stays blocked. Your own support company\u0027s remote support sessions start as usual. Programs you keep may start with Windows. Boxes you tick stay ticked."
+    "version":  "1.7.158",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.158/SystemCare-1.7.158-x64.msi",
+    "sha256":  "7DD295415BB07C11109B5BEAE97B8C7F610B7781EE90FDD755ECADF55D8953D6",
+    "sizeBytes":  78987264,
+    "releasedUtc":  "2027-01-01T16:35:52Z",
+    "notes":  "Your own support company\u0027s remote support and iSharpe programs always start, also with the install lock on, and a support session is no longer closed by mistake. New programs still cannot be installed by accident: SystemCare asks first."
 }
