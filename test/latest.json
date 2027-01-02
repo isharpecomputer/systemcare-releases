@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.160",
-    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.160/SystemCare-1.7.160-x64.msi",
-    "sha256":  "51358ABD09A9993243BC886FA40F8EADF06B002D8B26A2407F38E3B3EBAF4197",
-    "sizeBytes":  79028224,
-    "releasedUtc":  "2027-01-01T21:04:47Z",
-    "notes":  "PC Armor can now turn System Care\u0027s website notification and pop-up blocks on and off. The blocks are taken out of the browsers when System Care is uninstalled or its license ends."
+    "version":  "1.7.161",
+    "installerUrl":  "https://github.com/isharpecomputer/systemcare-releases/releases/download/v1.7.161/SystemCare-1.7.161-x64.msi",
+    "sha256":  "DBC5E87165E6A2B49B4F1235110BBE7EDF302E155E5CD8BD4A4EFD61436301EB",
+    "sizeBytes":  79073280,
+    "releasedUtc":  "2027-01-02T14:03:27Z",
+    "notes":  "The Sunday cleanup now empties the Recycle Bin, browsers always offer to save passwords, and there is one Sunday scan, which removes what it finds. When the license ends or SystemCare is removed, its settings go back to how they were."
 }
